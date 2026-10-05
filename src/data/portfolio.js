@@ -1,3 +1,5 @@
+import resumePilotImage from '../assets/images/resumecopilot.png';
+
 export const profile = {
   name: 'Akansha Amarkant Jha',
   role: 'Web Developer',
@@ -7,13 +9,13 @@ export const profile = {
   github: 'https://github.com/AkanshaSpark',
   resume: '/Akansha_Jha_Resume.pdf',
   objective:
-    'Web Developer with 6 months of experience in developing responsive web applications using React.js, Node.js, and RESTful APIs. Skilled in building scalable solutions and writing clean, maintainable code.',
+    'Web Developer with 8+ months of experience in developing responsive web applications using React.js, Node.js, and RESTful APIs. Skilled in building scalable solutions and writing clean, maintainable code. Immediate joiner.',
 };
 
 export const stats = [
-  { value: '6', label: 'Months of experience' },
+  { value: '8+', label: 'Months of experience' },
   { value: '3', label: 'Professional roles' },
-  { value: '3', label: 'Featured projects' },
+  { value: '2', label: 'Featured projects' },
   { value: '8.32', label: 'MCA grade' },
 ];
 
@@ -27,19 +29,32 @@ export const skills = [
 
 export const experience = [
   {
-    role: 'Web Development Intern', company: 'Cognifyz Technologies (Remote)', period: 'Jun 2026 – Jul 2026', accent: 'mint',
-    points: [
-      'Built responsive web pages and interactive JavaScript components, including a calculator, dynamic UI elements, and navigation systems.',
-      'Used HTML, CSS, Bootstrap, and vanilla JavaScript to deliver responsive interfaces.',
-      'Implemented CSS media queries and mobile-first navigation patterns.',
+    role: 'Junior Software Developer', company: 'PTS System & Solution', period: 'Aug 2026 – Present', accent: 'mint',
+    projects: [
+      {
+        title: 'Almats PPS', stack: 'Flutter Web · Node.js · Express.js · SQL Server · SAP Business One',
+        points: [
+          'Developed a production-grade Flutter Web PPS application integrated with Node.js, Express.js, SQL Server, and SAP Business One for end-to-end production workflows.',
+          'Implemented machine scheduling, rescheduling, machine allocation, production closure, and inventory transfer using REST APIs and SAP Service Layer.',
+          'Managed API integration, validation, testing, and deployment to reliably synchronize production data between the web application and SAP B1.',
+        ],
+      },
+      {
+        title: 'SAP AI Assistant', stack: 'Flutter / React · Node.js · AI', status: 'In development',
+        points: [
+          'Developing an AI-powered web assistant integrated with SAP Business One for natural-language interaction with real-time enterprise data.',
+          'Building a secure Node.js API layer connecting the AI assistant with SAP APIs, business logic, and real-time data retrieval.',
+          'Designing conversational workflows for querying SAP data, generating contextual responses, and simplifying production and business operations.',
+        ],
+      },
     ],
   },
   {
-    role: 'Software Developer (Trainee)', company: 'CognexiaAI LLP Pvt Ltd', period: 'Feb 2026 – May 2026', accent: 'coral',
+    role: 'Junior Software Developer Trainee', company: 'CognexiaAI · Safar App', period: 'Feb 2026 – May 2026', accent: 'coral',
     points: [
       'Developed a multi-module Flutter travel booking app with Bus, Hotel, Cab, Holidays, Train, and Flight services.',
       'Built responsive UI and booking workflows for Android and iOS.',
-      'Integrated Node.js REST APIs for booking, authentication, and travel data, using PostgreSQL for user and booking data.',
+      'Integrated Node.js REST APIs for booking operations, authentication, and real-time travel data management, using PostgreSQL for user, booking, and related data.',
     ],
   },
   {
@@ -54,7 +69,7 @@ export const experience = [
 
 export const projects = [
   {
-    title: 'ResumeCoPilot', type: 'AI-powered resume analyzer', featured: 'resumecopilot', stack: ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'Gemini AI'],
+    title: 'ResumePilot AI', type: 'AI-powered resume analyzer', featured: 'resumecopilot', image: resumePilotImage, stack: ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'Gemini AI'],
     description: 'An AI-powered resume analyzer that evaluates ATS compatibility, identifies missing keywords, and generates improvement suggestions.',
     highlights: [
       'Integrated Gemini AI for resume optimization, cover-letter generation, and personalized interview questions.',
@@ -63,20 +78,12 @@ export const projects = [
     ],
   },
   {
-    title: 'Placement Cell Management System', type: 'Campus recruitment platform', stack: ['ASP.NET MVC', 'Entity Framework', 'SQL Server', 'SSMS', 'Bootstrap'],
-    description: 'A web-based system that automates campus recruitment and student placement processes.',
-    highlights: [
-      'Built modules for student profiles, company registration, job postings, application tracking, and placement reporting.',
-      'Used ASP.NET MVC, Entity Framework, and SQL Server for secure, scalable backend functionality.',
-    ],
-  },
-  {
     title: 'Lumikart', type: 'AI-assisted e-commerce application', stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Gemini API'],
-    description: 'A full-stack MERN e-commerce application with product discovery, search, cart, and checkout functionality.',
+    description: 'A full-stack MERN e-commerce application with dynamic product listings, category filters, real-time search, and AI-assisted product discovery.',
     highlights: [
       'Built dynamic product listings, category filters, and real-time search.',
       'Integrated the Gemini API chatbot for product discovery, recommendations, and shopping queries.',
-      'Implemented JWT authentication, cart quantity management, order summaries, and checkout.',
+      'Implemented secure registration, login, and session management using JWT-based authorization.',
     ],
   },
 ];

@@ -200,7 +200,7 @@ function Experience() {
     <section id="experience" className="section experience-section">
       <SectionBackground variant="experience" />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <SectionHeading kicker="Experience" title="Responsive web, mobile, and WordPress development experience." />
+        <SectionHeading kicker="Experience" title="Enterprise SAP, web, and mobile development experience." />
         <div className="timeline mt-14">
           {experience.map((item, index) => (
             <motion.article className="timeline-card reveal-card" key={item.company} variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={index}>
@@ -210,11 +210,26 @@ function Experience() {
                 <h3>{item.role}</h3>
                 <p className="text-mint/85">{item.company}</p>
               </div>
-              <ul>
-                {item.points.map((point) => (
-                  <li key={point}>{point}</li>
-                ))}
-              </ul>
+              {item.projects ? (
+                <div className="space-y-7">
+                  {item.projects.map((project) => (
+                    <div key={project.title}>
+                      <h4 className="text-lg font-semibold text-pearl">{project.title}</h4>
+                      {project.status && <p className="mt-1 text-sm text-mint">{project.status}</p>}
+                      <p className="mt-2 text-sm text-pearl/60">{project.stack}</p>
+                      <ul className="mt-3">
+                        {project.points.map((point) => <li key={point}>{point}</li>)}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <ul>
+                  {item.points.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+              )}
             </motion.article>
           ))}
         </div>
@@ -350,7 +365,7 @@ function Projects() {
                 <span className="project-card__number">01</span>
                 <p>{project.type}</p>
               </div>
-            ) : <p>{project.type}</p>}
+            ) : <p className="project-type">{project.type}</p>}
             <h3>{project.title}</h3>
             <p className="project-description">{project.description}</p>
             <div className="flex flex-wrap gap-2">
